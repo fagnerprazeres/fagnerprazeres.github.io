@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gerentereservasaoluis1-boop.github.io/fagner-prazeres/sitemap.xml
