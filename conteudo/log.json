@@ -1,0 +1,9 @@
+{
+  "dias": {
+    "2026-12-09": [
+      {"tipo": "feed", "tema": "Portabilidade de carências - requisitos ANS", "operadora": "geral", "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/portabilidade-de-carencias"},
+      {"tipo": "feed", "tema": "Prazos máximos de atendimento ANS", "operadora": "geral", "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/prazos-maximos-de-atendimento"},
+      {"tipo": "story", "tema": "Sequência portabilidade de carências (5 stories)", "operadora": "geral", "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/portabilidade-de-carencias"}
+    ]
+  }
+}
