@@ -39,6 +39,26 @@
         "operadora": "Humana Saúde",
         "fonte": "https://mahoje.com.br/276631-2/"
       }
+    ],
+    "2026-12-11": [
+      {
+        "tipo": "feed",
+        "tema": "Plano de saúde para MEI (regras ANS empresário individual)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude-1/formas-de-contratacao-de-planos-de-saude-1/planos-coletivos-empresariais-contratados-por-empresario-individual"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Prazos máximos de carência (Lei 9.656/98)",
+        "operadora": "geral",
+        "fonte": "https://idec.org.br/consultas/dicas-e-direitos/saiba-quais-sao-as-carencias-permitidas"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência plano MEI (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude-1/formas-de-contratacao-de-planos-de-saude-1/planos-coletivos-empresariais-contratados-por-empresario-individual"
+      }
     ]
   }
 }
