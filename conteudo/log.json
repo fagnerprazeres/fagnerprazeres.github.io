@@ -59,6 +59,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude-1/formas-de-contratacao-de-planos-de-saude-1/planos-coletivos-empresariais-contratados-por-empresario-individual"
       }
+    ],
+    "2026-12-12": [
+      {
+        "tipo": "feed",
+        "tema": "Recém-nascido: inclusão no plano em 30 dias sem carência (Lei 9.656 art.12 III)",
+        "operadora": "geral",
+        "fonte": "https://querobolsa.com.br/revista/plano-de-saude-para-recem-nascido-tem-carencia"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Negativa de cobertura por escrito e reclamação na ANS (NIP)",
+        "operadora": "geral",
+        "fonte": "https://www.nsctotal.com.br/noticias/plano-de-saude-negou-cobertura-o-que-fazer-prazos-ans"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência recém-nascido no plano / plano infantil (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://idec.org.br/print/23427"
+      }
     ]
   }
 }
