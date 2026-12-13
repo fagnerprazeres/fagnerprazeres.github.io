@@ -79,6 +79,26 @@
         "operadora": "geral",
         "fonte": "https://idec.org.br/print/23427"
       }
+    ],
+    "2026-12-13": [
+      {
+        "tipo": "feed",
+        "tema": "Inadimplência: cancelamento só com 2 mensalidades e notificação prévia (RN 593)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Reajuste por faixa etária: última faixa aos 59 anos (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_reajuste_de_mensalidade_2025.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência atraso no pagamento / RN 593 (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
+      }
     ]
   }
 }
