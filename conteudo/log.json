@@ -99,6 +99,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
       }
+    ],
+    "2026-12-14": [
+      {
+        "tipo": "feed",
+        "tema": "SulAmérica Linha Vital chega a São Luís (plano empresarial, rede UDI/Natus Lumine/HRO)",
+        "operadora": "SulAmérica",
+        "fonte": "https://revistaapolice.com.br/2026/12/sulamerica-expande-linha-vital-para-maranhao-e-sergipe/"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Como escolher: confira a rede credenciada antes de assinar (família, com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/jornada-do-beneficiario-defeso.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência SulAmérica Vital em São Luís (5 stories)",
+        "operadora": "SulAmérica",
+        "fonte": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/sulamerica-expande-presenca-no-nordeste-com-linha-vital-e-foco-no-fortalecimento-regional/"
+      }
     ]
   }
 }
