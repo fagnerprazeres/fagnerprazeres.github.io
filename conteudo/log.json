@@ -119,6 +119,26 @@
         "operadora": "SulAmérica",
         "fonte": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/sulamerica-expande-presenca-no-nordeste-com-linha-vital-e-foco-no-fortalecimento-regional/"
       }
+    ],
+    "2026-12-15": [
+      {
+        "tipo": "feed",
+        "tema": "Segmentação: plano ambulatorial não cobre internação (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Demitido sem justa causa pode manter o plano empresarial (art. 30, cartilha ANS)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/07_CartilhaAposentadoseDemitidos_2025r11.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência segmentação: ambulatorial, hospitalar, obstetrícia, combinações (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf"
+      }
     ]
   }
 }
