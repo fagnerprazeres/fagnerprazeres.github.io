@@ -139,6 +139,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf"
       }
+    ],
+    "2026-12-16": [
+      {
+        "tipo": "feed",
+        "tema": "Maranhão lidera alta do plano odontológico (+15,76% em 12 meses, dados ANS out/2026)",
+        "operadora": "geral",
+        "fonte": "https://revistaapolice.com.br/2026/12/planos-de-saude-chegam-a-532-milhoes-de-beneficiarios/"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Férias: abrangência geográfica do plano (municipal, estadual, nacional) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência plano odontológico no Maranhão / odonto pelo CNPJ (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://revistaapolice.com.br/2026/12/planos-de-saude-chegam-a-532-milhoes-de-beneficiarios/"
+      }
     ]
   }
 }
