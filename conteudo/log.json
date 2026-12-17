@@ -159,6 +159,26 @@
         "operadora": "geral",
         "fonte": "https://revistaapolice.com.br/2026/12/planos-de-saude-chegam-a-532-milhoes-de-beneficiarios/"
       }
+    ],
+    "2026-12-17": [
+      {
+        "tipo": "feed",
+        "tema": "Doença preexistente: CPT até 24 meses ou agravo, declaração de saúde (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/cobertura-parcial-temporaria-cpt-para-doencas-e-lesoes-preexistentes"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Plano empresarial com menos de 30 vidas: reajuste por agrupamento (pool) da operadora",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_reajuste_de_mensalidade_2025.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência doença preexistente / declaração de saúde / CPT / empresarial 30+ vidas sem CPT (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/cobertura-parcial-temporaria-cpt-para-doencas-e-lesoes-preexistentes"
+      }
     ]
   }
 }
