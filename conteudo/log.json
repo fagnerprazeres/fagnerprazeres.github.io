@@ -179,6 +179,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/cobertura-parcial-temporaria-cpt-para-doencas-e-lesoes-preexistentes"
       }
+    ],
+    "2026-12-18": [
+      {
+        "tipo": "feed",
+        "tema": "Portabilidade de carências: trocar de plano sem nova carência (requisitos ANS)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/formas-de-ingressar-num-plano-sem-carencias-ou-cobertura-parcial-temporaria/portabilidade-de-carencias"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Tipos de contratação: individual, coletivo por adesão, empresarial e reajuste (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/centrais-de-conteudo/o-que-o-beneficiario-precisa-saber-pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência portabilidade de carências: 2 anos, sem nova declaração de saúde (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/formas-de-ingressar-num-plano-sem-carencias-ou-cobertura-parcial-temporaria/portabilidade-de-carencias"
+      }
     ]
   }
 }
