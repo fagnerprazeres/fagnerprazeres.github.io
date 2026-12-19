@@ -199,6 +199,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/formas-de-ingressar-num-plano-sem-carencias-ou-cobertura-parcial-temporaria/portabilidade-de-carencias"
       }
+    ],
+    "2026-12-19": [
+      {
+        "tipo": "feed",
+        "tema": "Plano empresarial é o que mais cresce (+2,37% em 12 meses, ANS out/2026)",
+        "operadora": "geral",
+        "fonte": "https://revistaapolice.com.br/2026/12/planos-de-saude-chegam-a-532-milhoes-de-beneficiarios/"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Urgência e emergência: carência máxima de 24h (Lei 9.656 art.12 V c) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://planalto.gov.br/ccivil_03/leis/L9656compilado.htm"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência plano pelo CNPJ/MEI: empresarial cresce, 70% dos vínculos são empresariais (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://ndmais.com.br/economia/negocios/plano-de-saude-empresarial-porta-de-entrada-saude-privada"
+      }
     ]
   }
 }
