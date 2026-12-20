@@ -219,6 +219,26 @@
         "operadora": "geral",
         "fonte": "https://ndmais.com.br/economia/negocios/plano-de-saude-empresarial-porta-de-entrada-saude-privada"
       }
+    ],
+    "2026-12-20": [
+      {
+        "tipo": "feed",
+        "tema": "Reajuste anual plano individual/familiar: teto ANS 5,11% (2026/2027), só no mês de aniversário (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://agenciagov.ebc.com.br/noticias/202605/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Plano de saúde é despesa médica dedutível no IR (titular e dependentes da declaração)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/deducoes/o-que-posso-deduzir-como"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência reajuste individual 5,11% / mês de aniversário / coletivo não segue o teto (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://agenciagov.ebc.com.br/noticias/202605/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares ; https://terrabrasilnoticias.com/2026/12/ans-limita-reajuste-de-planos-individuais-a-511-em-2026/"
+      }
     ]
   }
 }
