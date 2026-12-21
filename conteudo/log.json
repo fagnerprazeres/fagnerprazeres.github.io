@@ -239,6 +239,26 @@
         "operadora": "geral",
         "fonte": "https://agenciagov.ebc.com.br/noticias/202605/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares ; https://terrabrasilnoticias.com/2026/12/ans-limita-reajuste-de-planos-individuais-a-511-em-2026/"
       }
+    ],
+    "2026-12-21": [
+      {
+        "tipo": "feed",
+        "tema": "Criança internada: acompanhante de menor de 18 anos coberto (Lei 9.656 art.12 II f) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9656-3-junho-1998-353439-normaatualizada-pl.pdf"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Hospital saiu da rede: aviso com 30 dias de antecedência (RN 585)",
+        "operadora": "geral",
+        "fonte": "https://agenciagov.ebc.com.br/noticias/202308/ans-atualiza-regras-para-alteracao-de-hospitais-nos-planos-de-saude"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência hospital saiu do plano: aviso 30 dias, substituto equivalente, internado fica até a alta (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9656-3-junho-1998-353439-normaatualizada-pl.pdf ; https://agenciagov.ebc.com.br/noticias/202308/ans-atualiza-regras-para-alteracao-de-hospitais-nos-planos-de-saude"
+      }
     ]
   }
 }
