@@ -259,6 +259,26 @@
         "operadora": "geral",
         "fonte": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9656-3-junho-1998-353439-normaatualizada-pl.pdf ; https://agenciagov.ebc.com.br/noticias/202308/ans-atualiza-regras-para-alteracao-de-hospitais-nos-planos-de-saude"
       }
+    ],
+    "2026-12-22": [
+      {
+        "tipo": "feed",
+        "tema": "Humana Saúde: rede própria em São Luís com fono, psicólogo e terapia ocupacional (4 unidades CIN)",
+        "operadora": "Humana Saúde",
+        "fonte": "https://www.humanasaude.com.br/nordeste/atendimento/rede-propria/"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Prazos máximos de atendimento ANS: consulta básica em até 7 dias úteis (com foto do Fagner)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/prazos-maximos-de-atendimento"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência prazos ANS: 7 dias básica, 14 especialidades, 10 terapias, protocolo (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/prazos-maximos-de-atendimento"
+      }
     ]
   }
 }
