@@ -279,6 +279,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/prazos-maximos-de-atendimento"
       }
+    ],
+    "2026-12-23": [
+      {
+        "tipo": "feed",
+        "tema": "Inadimplência: plano não cancela na hora - 2 mensalidades, aviso até 50º dia, 10 dias para pagar (RN 593)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Recém-nascido: inclusão como dependente sem carência em até 30 dias, plano com obstetrícia (Lei 9.656 art.12 III) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2023/18072023-Plano-de-saude-deve-inscrever-recem-nascido-neto-de-titular-e-custear-internacao-que-supere-30o-dia-do-nascimento.aspx"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência inadimplência: 2 mensalidades, 10 dias após aviso, internado não pode ter plano cancelado (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
+      }
     ]
   }
 }
