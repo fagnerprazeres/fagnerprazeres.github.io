@@ -299,6 +299,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf"
       }
+    ],
+    "2026-12-24": [
+      {
+        "tipo": "feed",
+        "tema": "Ano novo: comece a carência agora (carência conta do início do contrato; 24h urgência, 180 dias, 300 dias parto) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://idec.org.br/consultas/dicas-e-direitos/saiba-quais-sao-as-carencias-permitidas"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Aposentado pode manter o plano empresarial (art. 31: 10+ anos de contribuição ou 1 ano por ano pago; pagamento integral; 30 dias para optar)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/aposentados-e-demitidos"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência com x sem coparticipação: paga parte quando usa / mensalidade fixa / mensalidade menor nem sempre é gastar menos / cotação (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/NT_ARR__Mecanismos_de_Regulao_Financeira.pdf"
+      }
     ]
   }
 }
