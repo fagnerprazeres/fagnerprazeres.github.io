@@ -319,6 +319,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/NT_ARR__Mecanismos_de_Regulao_Financeira.pdf"
       }
+    ],
+    "2026-12-25": [
+      {
+        "tipo": "feed",
+        "tema": "Bradesco Saúde aposta nas pequenas empresas (PME +11,6% no 3º tri, 1,14 mi vidas; assistente no WhatsApp para corretores em 2027)",
+        "operadora": "Bradesco Saúde",
+        "fonte": "https://seudinheiro.com/2026/empresas/plano-para-pmes-produto-para-pets-volta-do-vgbl-e-ate-ajuda-para-quitar-financiamento-as-apostas-do-bradesco-para-2027-miql"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Rol da ANS: lista de coberturas obrigatórias, atualizada pela ANS (Cosaúde 15/12) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-novas-propostas-de-cobertura-pelos-planos-de-saude"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência Rol da ANS: o que o plano é obrigado a cobrir / atualização / cobertura depende da segmentação (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-novas-propostas-de-cobertura-pelos-planos-de-saude"
+      }
     ]
   }
 }
