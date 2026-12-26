@@ -339,6 +339,26 @@
         "operadora": "geral",
         "fonte": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-novas-propostas-de-cobertura-pelos-planos-de-saude"
       }
+    ],
+    "2026-12-26": [
+      {
+        "tipo": "feed",
+        "tema": "Doença preexistente: dá pra ter plano (Declaração de Saúde, CPT até 24 meses, agravo) - com foto do Fagner",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/cobertura-parcial-temporaria-cpt-para-doencas-e-lesoes-preexistentes"
+      },
+      {
+        "tipo": "feed",
+        "tema": "Abrangência geográfica: seu plano vale fora de São Luís? (municipal, grupo de municípios, estadual, grupo de estados, nacional) - antes de viajar",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/arquivos/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude/cartilha_plano_de_saude.pdf"
+      },
+      {
+        "tipo": "story",
+        "tema": "Sequência doença preexistente: Declaração de Saúde obrigatória / CPT até 24 meses só cirurgia, UTI e alta complexidade / agravo (5 stories)",
+        "operadora": "geral",
+        "fonte": "https://www.gov.br/ans/pt-br/assuntos/consumidor/cobertura-parcial-temporaria-cpt-para-doencas-e-lesoes-preexistentes"
+      }
     ]
   }
 }
